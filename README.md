@@ -40,9 +40,10 @@ Additional languages may be used as the challenge progresses.
 | 04  | —       | —        | ⬜      |
 | 05  | —       | —        | ⬜      |
 | ... | ...     | ...      | ⬜      |
+| 094 | Boundary Traversal of a Binary Tree | C++ | ✅ |
 | 365 | —       | —        | ⬜      |
 
-**Progress: 93 / 365 days completed**
+**Progress: 94 / 365 days completed**
 
 ---
 
