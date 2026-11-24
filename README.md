@@ -41,9 +41,10 @@ Additional languages may be used as the challenge progresses.
 | 05  | —       | —        | ⬜      |
 | ... | ...     | ...      | ⬜      |
 | 094 | Boundary Traversal of a Binary Tree | C++ | ✅ |
+| 095 | Vertical Order Traversal of a Binary Tree | C++ | ✅ |
 | 365 | —       | —        | ⬜      |
 
-**Progress: 94 / 365 days completed**
+**Progress: 95 / 365 days completed**
 
 ---
 
