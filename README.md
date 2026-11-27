@@ -11,8 +11,8 @@ This repository contains my daily coding problems, solutions, approaches, and le
 ## 🎯 Challenge Goals
 
 * 💻 Code every day for 365 days
-* 🧠 Improve problem-solving and DSA skills
-* 📚 Strengthen programming fundamentals
+* 🧠 Improve problem-solving skills
+* 📚 Strengthen DSA fundamentals
 * ⚡ Learn to write efficient and clean code
 * 📝 Document what I learn every day
 * 🔥 Build consistency through daily practice
@@ -43,9 +43,10 @@ Additional languages may be used as the challenge progresses.
 | 094 | Boundary Traversal of a Binary Tree | C++ | ✅ |
 | 095 | Vertical Order Traversal of a Binary Tree | C++ | ✅ |
 | 096 | Top View of a Binary Tree | C++ | ✅ |
+| 097 | Bottom View of a Binary Tree | C++ | ✅ |
 | 365 | —       | —        | ⬜      |
 
-**Progress: 96 / 365 days completed**
+**Progress: 97 / 365 days completed**
 
 ---
 
