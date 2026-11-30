@@ -46,9 +46,10 @@ Additional languages may be used as the challenge progresses.
 | 097 | Bottom View of a Binary Tree | C++ | ✅ |
 | 098 | Left View of a Binary Tree | C++ | ✅ |
 | 099 | Right View of a Binary Tree | C++ | ✅ |
+| 100 | Diagonal Traversal of a Binary Tree | C++ | ✅ |
 | 365 | —       | —        | ⬜      |
 
-**Progress: 99 / 365 days completed**
+**Progress: 100 / 365 days completed**
 
 ---
 
