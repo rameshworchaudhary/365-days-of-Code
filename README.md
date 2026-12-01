@@ -47,9 +47,10 @@ Additional languages may be used as the challenge progresses.
 | 098 | Left View of a Binary Tree | C++ | ✅ |
 | 099 | Right View of a Binary Tree | C++ | ✅ |
 | 100 | Diagonal Traversal of a Binary Tree | C++ | ✅ |
+| 101 | Zigzag Level Order Traversal | C++ | ✅ |
 | 365 | —       | —        | ⬜      |
 
-**Progress: 100 / 365 days completed**
+**Progress: 101 / 365 days completed**
 
 ---
 
