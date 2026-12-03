@@ -49,9 +49,10 @@ Additional languages may be used as the challenge progresses.
 | 100 | Diagonal Traversal of a Binary Tree | C++ | ✅ |
 | 101 | Zigzag Level Order Traversal | C++ | ✅ |
 | 102 | Maximum Width of a Binary Tree | C++ | ✅ |
+| 103 | Diameter of a Binary Tree | C++ | ✅ |
 | 365 | —       | —        | ⬜      |
 
-**Progress: 102 / 365 days completed**
+**Progress: 103 / 365 days completed**
 
 ---
 
