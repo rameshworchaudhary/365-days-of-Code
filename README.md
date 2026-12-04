@@ -4,7 +4,7 @@ Welcome to my **365 Days of Code** journey!
 
 The goal is simple: **code every single day for 365 days**, improve my problem-solving skills, strengthen my DSA fundamentals, and build consistency as a Computer Science student.
 
-This repository contains my daily coding problems, solutions, approaches, and learnings throughout the challenge.
+This repository contains my daily coding problems, solutions, approaches, and learnings throughout this challenge.
 
 ---
 
@@ -50,9 +50,10 @@ Additional languages may be used as the challenge progresses.
 | 101 | Zigzag Level Order Traversal | C++ | ✅ |
 | 102 | Maximum Width of a Binary Tree | C++ | ✅ |
 | 103 | Diameter of a Binary Tree | C++ | ✅ |
+| 104 | Check if a Binary Tree is Balanced | C++ | ✅ |
 | 365 | —       | —        | ⬜      |
 
-**Progress: 103 / 365 days completed**
+**Progress: 104 / 365 days completed**
 
 ---
 
