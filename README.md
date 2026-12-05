@@ -51,9 +51,10 @@ Additional languages may be used as the challenge progresses.
 | 102 | Maximum Width of a Binary Tree | C++ | ✅ |
 | 103 | Diameter of a Binary Tree | C++ | ✅ |
 | 104 | Check if a Binary Tree is Balanced | C++ | ✅ |
+| 105 | Check if Two Binary Trees are Identical | C++ | ✅ |
 | 365 | —       | —        | ⬜      |
 
-**Progress: 104 / 365 days completed**
+**Progress: 105 / 365 days completed**
 
 ---
 
