@@ -52,9 +52,10 @@ Additional languages may be used as the challenge progresses.
 | 103 | Diameter of a Binary Tree | C++ | ✅ |
 | 104 | Check if a Binary Tree is Balanced | C++ | ✅ |
 | 105 | Check if Two Binary Trees are Identical | C++ | ✅ |
+| 106 | Check if a Binary Tree is Symmetric | C++ | ✅ |
 | 365 | —       | —        | ⬜      |
 
-**Progress: 105 / 365 days completed**
+**Progress: 106 / 365 days completed**
 
 ---
 
