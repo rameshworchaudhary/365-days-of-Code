@@ -53,9 +53,10 @@ Additional languages may be used as the challenge progresses.
 | 104 | Check if a Binary Tree is Balanced | C++ | ✅ |
 | 105 | Check if Two Binary Trees are Identical | C++ | ✅ |
 | 106 | Check if a Binary Tree is Symmetric | C++ | ✅ |
+| 107 | Mirror a Binary Tree | C++ | ✅ |
 | 365 | —       | —        | ⬜      |
 
-**Progress: 106 / 365 days completed**
+**Progress: 107 / 365 days completed**
 
 ---
 
