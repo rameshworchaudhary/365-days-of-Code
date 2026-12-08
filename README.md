@@ -54,9 +54,10 @@ Additional languages may be used as the challenge progresses.
 | 105 | Check if Two Binary Trees are Identical | C++ | ✅ |
 | 106 | Check if a Binary Tree is Symmetric | C++ | ✅ |
 | 107 | Mirror a Binary Tree | C++ | ✅ |
+| 108 | Lowest Common Ancestor in a Binary Tree | C++ | ✅ |
 | 365 | —       | —        | ⬜      |
 
-**Progress: 107 / 365 days completed**
+**Progress: 108 / 365 days completed**
 
 ---
 
