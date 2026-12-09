@@ -55,9 +55,10 @@ Additional languages may be used as the challenge progresses.
 | 106 | Check if a Binary Tree is Symmetric | C++ | ✅ |
 | 107 | Mirror a Binary Tree | C++ | ✅ |
 | 108 | Lowest Common Ancestor in a Binary Tree | C++ | ✅ |
+| 109 | Validate a Binary Search Tree | C++ | ✅ |
 | 365 | —       | —        | ⬜      |
 
-**Progress: 108 / 365 days completed**
+**Progress: 109 / 365 days completed**
 
 ---
 
