@@ -56,9 +56,10 @@ Additional languages may be used as the challenge progresses.
 | 107 | Mirror a Binary Tree | C++ | ✅ |
 | 108 | Lowest Common Ancestor in a Binary Tree | C++ | ✅ |
 | 109 | Validate a Binary Search Tree | C++ | ✅ |
+| 110 | Kth Smallest Element in a BST | C++ | ✅ |
 | 365 | —       | —        | ⬜      |
 
-**Progress: 109 / 365 days completed**
+**Progress: 110 / 365 days completed**
 
 ---
 
