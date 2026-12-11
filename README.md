@@ -57,9 +57,10 @@ Additional languages may be used as the challenge progresses.
 | 108 | Lowest Common Ancestor in a Binary Tree | C++ | ✅ |
 | 109 | Validate a Binary Search Tree | C++ | ✅ |
 | 110 | Kth Smallest Element in a BST | C++ | ✅ |
+| 111 | Delete Node in a BST | C++ | ✅ |
 | 365 | —       | —        | ⬜      |
 
-**Progress: 110 / 365 days completed**
+**Progress: 111 / 365 days completed**
 
 ---
 
