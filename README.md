@@ -58,9 +58,10 @@ Additional languages may be used as the challenge progresses.
 | 109 | Validate a Binary Search Tree | C++ | ✅ |
 | 110 | Kth Smallest Element in a BST | C++ | ✅ |
 | 111 | Delete Node in a BST | C++ | ✅ |
+| 112 | Insert into a Binary Search Tree | C++ | ✅ |
 | 365 | —       | —        | ⬜      |
 
-**Progress: 111 / 365 days completed**
+**Progress: 112 / 365 days completed**
 
 ---
 
