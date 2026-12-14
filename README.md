@@ -60,9 +60,10 @@ Additional languages may be used as the challenge progresses.
 | 111 | Delete Node in a BST | C++ | ✅ |
 | 112 | Insert into a Binary Search Tree | C++ | ✅ |
 | 113 | Search in a Binary Search Tree | C++ | ✅ |
+| 114 | Range Sum of BST | C++ | ✅ |
 | 365 | —       | —        | ⬜      |
 
-**Progress: 113 / 365 days completed**
+**Progress: 114 / 365 days completed**
 
 ---
 
