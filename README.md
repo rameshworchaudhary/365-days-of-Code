@@ -63,9 +63,10 @@ Additional languages may be used as the challenge progresses.
 | 114 | Range Sum of BST | C++ | ✅ |
 | 115 | Minimum Absolute Difference in BST | C++ | ✅ |
 | 116 | Convert BST to Greater Sum Tree | C++ | ✅ |
+| 117 | Balance a Binary Search Tree | C++ | ✅ |
 | 365 | —       | —        | ⬜      |
 
-**Progress: 116 / 365 days completed**
+**Progress: 117 / 365 days completed**
 
 ---
 
