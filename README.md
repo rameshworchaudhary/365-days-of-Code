@@ -65,9 +65,10 @@ Additional languages may be used as the challenge progresses.
 | 116 | Convert BST to Greater Sum Tree | C++ | ✅ |
 | 117 | Balance a Binary Search Tree | C++ | ✅ |
 | 118 | Two Sum IV - Input is a BST | C++ | ✅ |
+| 119 | Lowest Common Ancestor of a Binary Search Tree | C++ | ✅ |
 | 365 | —       | —        | ⬜      |
 
-**Progress: 118 / 365 days completed**
+**Progress: 119 / 365 days completed**
 
 ---
 
