@@ -66,9 +66,10 @@ Additional languages may be used as the challenge progresses.
 | 117 | Balance a Binary Search Tree | C++ | ✅ |
 | 118 | Two Sum IV - Input is a BST | C++ | ✅ |
 | 119 | Lowest Common Ancestor of a Binary Search Tree | C++ | ✅ |
+| 120 | Construct Binary Search Tree from Preorder Traversal | C++ | ✅ |
 | 365 | —       | —        | ⬜      |
 
-**Progress: 119 / 365 days completed**
+**Progress: 120 / 365 days completed**
 
 ---
 
