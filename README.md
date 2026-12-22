@@ -68,9 +68,10 @@ Additional languages may be used as the challenge progresses.
 | 119 | Lowest Common Ancestor of a Binary Search Tree | C++ | ✅ |
 | 120 | Construct Binary Search Tree from Preorder Traversal | C++ | ✅ |
 | 121 | Recover Binary Search Tree | C++ | ✅ |
+| 122 | Trim a Binary Search Tree | C++ | ✅ |
 | 365 | —       | —        | ⬜      |
 
-**Progress: 121 / 365 days completed**
+**Progress: 122 / 365 days completed**
 
 ---
 
