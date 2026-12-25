@@ -70,9 +70,11 @@ Additional languages may be used as the challenge progresses.
 | 121 | Recover Binary Search Tree | C++ | ✅ |
 | 122 | Trim a Binary Search Tree | C++ | ✅ |
 | 123 | Convert Sorted Array to Binary Search Tree | C++ | ✅ |
+| 124 | Delete Node in a Binary Search Tree | C++ | ✅ |
+| 125 | Binary Search Tree Iterator | C++ | ✅ |
 | 365 | —       | —        | ⬜      |
 
-**Progress: 123 / 365 days completed**
+**Progress: 125 / 365 days completed**
 
 ---
 
