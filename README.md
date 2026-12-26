@@ -72,9 +72,19 @@ Additional languages may be used as the challenge progresses.
 | 123 | Convert Sorted Array to Binary Search Tree | C++ | ✅ |
 | 124 | Delete Node in a Binary Search Tree | C++ | ✅ |
 | 125 | Binary Search Tree Iterator | C++ | ✅ |
+| 126 | Reverse Linked List | C++ | ✅ |
+| 127 | Linked List Cycle | C++ | ✅ |
+| 128 | Merge Two Sorted Lists | C++ | ✅ |
+| 129 | Remove Nth Node From End of List | C++ | ✅ |
+| 130 | Middle of the Linked List | C++ | ✅ |
+| 131 | Palindrome Linked List | C++ | ✅ |
+| 132 | Add Two Numbers | C++ | ✅ |
+| 133 | Intersection of Two Linked Lists | C++ | ✅ |
+| 134 | Reverse Nodes in k-Group | C++ | ✅ |
+| 135 | Copy List with Random Pointer | C++ | ✅ |
 | 365 | —       | —        | ⬜      |
 
-**Progress: 125 / 365 days completed**
+**Progress: 135 / 365 days completed**
 
 ---
 
