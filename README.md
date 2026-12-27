@@ -82,9 +82,10 @@ Additional languages may be used as the challenge progresses.
 | 133 | Intersection of Two Linked Lists | C++ | ✅ |
 | 134 | Reverse Nodes in k-Group | C++ | ✅ |
 | 135 | Copy List with Random Pointer | C++ | ✅ |
+| 136 | Merge k Sorted Lists | C++ | ✅ |
 | 365 | —       | —        | ⬜      |
 
-**Progress: 135 / 365 days completed**
+**Progress: 136 / 365 days completed**
 
 ---
 
