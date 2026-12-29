@@ -84,9 +84,10 @@ Additional languages may be used as the challenge progresses.
 | 135 | Copy List with Random Pointer | C++ | ✅ |
 | 136 | Merge k Sorted Lists | C++ | ✅ |
 | 137 | Sort List | C++ | ✅ |
+| 138 | Rotate List | C++ | ✅ |
 | 365 | —       | —        | ⬜      |
 
-**Progress: 137 / 365 days completed**
+**Progress: 138 / 365 days completed**
 
 ---
 
