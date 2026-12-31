@@ -85,9 +85,10 @@ Additional languages may be used as the challenge progresses.
 | 136 | Merge k Sorted Lists | C++ | ✅ |
 | 137 | Sort List | C++ | ✅ |
 | 138 | Rotate List | C++ | ✅ |
+| 139 | Partition List | C++ | ✅ |
 | 365 | —       | —        | ⬜      |
 
-**Progress: 138 / 365 days completed**
+**Progress: 139 / 365 days completed**
 
 ---
 
