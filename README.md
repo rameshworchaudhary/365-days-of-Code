@@ -87,9 +87,10 @@ Additional languages may be used as the challenge progresses.
 | 138 | Rotate List | C++ | ✅ |
 | 139 | Partition List | C++ | ✅ |
 | 140 | Reorder List | C++ | ✅ |
+| 141 | Swap Nodes in Pairs | C++ | ✅ |
 | 365 | —       | —        | ⬜      |
 
-**Progress: 140 / 365 days completed**
+**Progress: 141 / 365 days completed**
 
 ---
 
